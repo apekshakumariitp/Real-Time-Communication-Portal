@@ -1,0 +1,9 @@
+export const CONNECTION_STATUS = {
+  CONNECTING: "CONNECTING",
+  CONNECTED: "CONNECTED",
+  DISCONNECTED: "DISCONNECTED",
+};
+
+export const WS_URL = "ws://localhost:8080";
+
+export const MAX_MESSAGE_LENGTH = 500;
