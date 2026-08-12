@@ -1,6 +1,5 @@
-(
-echo node_modules/
-echo dist/
-echo .env
-echo .env.local
-) > .gitignore
+node_modules/
+dist/
+.env
+.env.local
+*.log
